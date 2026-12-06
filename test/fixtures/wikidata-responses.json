@@ -1,0 +1,147 @@
+{
+  "search_taylor": {
+    "search": [
+      {
+        "id": "Q11869",
+        "label": "Zachary Taylor",
+        "description": "President of the United States from 1849 to 1850"
+      }
+    ]
+  },
+  "label_taylor": {
+    "entities": {
+      "Q11869": {
+        "labels": {
+          "en": {
+            "value": "Zachary Taylor"
+          }
+        }
+      }
+    }
+  },
+  "search_greyhound": {
+    "search": [
+      {
+        "id": "Q18498",
+        "label": "Greyhound",
+        "description": "dog breed"
+      }
+    ]
+  },
+  "search_zig": {
+    "search": [
+      {
+        "id": "Q51885456",
+        "label": "Zig",
+        "description": "programming language"
+      },
+      {
+        "id": "Q104837396",
+        "label": "Zig",
+        "description": "family name"
+      }
+    ]
+  },
+  "label_zig_lang": {
+    "entities": {
+      "Q51885456": {
+        "labels": {
+          "en": {
+            "value": "Zig"
+          }
+        }
+      }
+    }
+  },
+  "members_taylor": {
+    "head": {
+      "vars": [
+        "item"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q11869"
+          }
+        }
+      ]
+    }
+  },
+  "members_greyhound": {
+    "head": {
+      "vars": [
+        "item"
+      ]
+    },
+    "results": {
+      "bindings": []
+    }
+  },
+  "members_zig": {
+    "head": {
+      "vars": [
+        "item"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q51885456"
+          }
+        }
+      ]
+    }
+  },
+  "search_arthur": {
+    "search": [
+      {
+        "id": "Q99516921",
+        "label": "Chester Arthur",
+        "description": "male given name"
+      },
+      {
+        "id": "Q35498",
+        "label": "Chester A. Arthur",
+        "description": "president of the United States from 1881 to 1885"
+      },
+      {
+        "id": "Q116940580",
+        "label": "Chester Arthur",
+        "description": "painted plaster sculpture by Lot Flannery"
+      }
+    ]
+  },
+  "members_arthur": {
+    "head": {
+      "vars": [
+        "item"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q35498"
+          }
+        }
+      ]
+    }
+  },
+  "label_arthur": {
+    "entities": {
+      "Q35498": {
+        "labels": {
+          "en": {
+            "value": "Chester A. Arthur"
+          }
+        }
+      }
+    }
+  }
+}

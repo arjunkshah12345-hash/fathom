@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+  <meta name="theme-color" content="#09233b">
+  <title>Fathom · The Daily Sounding</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="sky">
+    <canvas id="seascape" aria-hidden="true"></canvas>
+    <header><button id="menu" aria-label="Game menu">☰</button><div><button id="sound" aria-label="Dive sounds" aria-pressed="false">♪</button><button id="stats" aria-label="Dive statistics">▥</button><button id="settings" aria-label="Settings">⚙</button></div></header>
+    <div class="mast"><h1 aria-label="Fathom"><canvas id="logo" aria-hidden="true"></canvas></h1><h2>The Daily Sounding</h2><p>7 prompts <b>·</b> 25 seconds each <b>·</b> rarer answers sink deeper</p></div>
+  </div>
+  <main><canvas id="water" aria-hidden="true"></canvas><aside id="depth-scale" class="depth-scale" aria-hidden="true"><span class="depth-scale__cursor"></span><div class="depth-scale__viewport"><div id="depth-scale-strip" class="depth-scale__strip"></div></div></aside><div class="console">
+    <div class="telemetry"><span><i></i><span id="zone">Surface</span></span><span id="track" aria-label="Prompt progress"></span><span class="readings"><span id="depth">0000 m</span><span id="score">0 pts</span></span></div>
+    <canvas id="sub" width="52" height="26" aria-hidden="true"></canvas>
+    <section id="game" aria-label="Dive controls"></section>
+    <footer><button id="how">ⓘ &nbsp; How to play</button><span>FATHOM <b>✦</b> OPEN SOURCE</span></footer>
+  </div></main>
+  <dialog id="panel" aria-labelledby="panelTitle"><button class="close" aria-label="Close">×</button><div id="panelBody"></div></dialog>
+  <script src="./art.js" defer></script>
+  <script type="module" src="./app.js"></script>
+</body></html>

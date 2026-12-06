@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071f32">
+  <title>Fathom · Depth Charge</title>
+  <link rel="stylesheet" href="./party.css">
+  <script type="module" src="./party.js"></script>
+</head>
+<body>
+  <main>
+    <nav><a href="./">← Surface</a><span>2–8 players</span></nav>
+    <header>
+      <canvas id="reef" width="520" height="126" aria-hidden="true"></canvas>
+      <div class="title"><h1>Depth<br><em>Charge</em></h1></div>
+    </header>
+    <section id="entry" class="panel">
+      <h2>Dive together</h2>
+      <p>Holding the charge? Answer the prompt to pass it on. Its hidden fuse lasts 10–30 seconds. If it blows in your hands, you lose a life. Last diver afloat wins.</p>
+      <form id="entryForm">
+        <label for="name">Diver name</label><input id="name" placeholder="Your name" maxlength="24" required autocomplete="nickname">
+        <div class="actions"><button value="create">Create room</button><span>or</span><label class="sr" for="code">Room code</label><input id="code" maxlength="5" placeholder="ROOM CODE" autocomplete="off" autocapitalize="characters"><button class="secondary" value="join">Join</button></div>
+      </form>
+    </section>
+    <section id="game" class="panel" hidden>
+      <div class="bar"><span id="stage"></span><button id="copy" class="chip" title="Copy room code"></button></div>
+      <h2 id="prompt"></h2><p id="detail"></p>
+      <p id="turn" role="status" hidden></p>
+      <form id="guessForm" hidden><label for="guess">Your answer</label><div class="guessrow"><input id="guess" maxlength="128" required autocomplete="off"><button>Pass charge</button></div></form>
+      <h3>Dive crew</h3><ul id="crew"></ul>
+      <button id="start" hidden>Start dive</button>
+      <button id="again" class="secondary" hidden>Back to lobby</button>
+    </section>
+    <p id="notice" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

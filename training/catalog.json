@@ -1,0 +1,834 @@
+{
+  "elements": [
+    {
+      "name": "Hydrogen",
+      "aliases": [
+        "H"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Helium",
+      "aliases": [
+        "He"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Lithium",
+      "aliases": [
+        "Li"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Beryllium",
+      "aliases": [
+        "Be"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Boron",
+      "aliases": [
+        "B"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Carbon",
+      "aliases": [
+        "C"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Nitrogen",
+      "aliases": [
+        "N"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Oxygen",
+      "aliases": [
+        "O"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Fluorine",
+      "aliases": [
+        "F"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Neon",
+      "aliases": [
+        "Ne"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Sodium",
+      "aliases": [
+        "Na"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Magnesium",
+      "aliases": [
+        "Mg"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Aluminium",
+      "aliases": [
+        "Al",
+        "aluminum"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Silicon",
+      "aliases": [
+        "Si"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Phosphorus",
+      "aliases": [
+        "P"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Sulfur",
+      "aliases": [
+        "S",
+        "sulphur"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Chlorine",
+      "aliases": [
+        "Cl"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Argon",
+      "aliases": [
+        "Ar"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Potassium",
+      "aliases": [
+        "K"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Calcium",
+      "aliases": [
+        "Ca"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Scandium",
+      "aliases": [
+        "Sc"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Titanium",
+      "aliases": [
+        "Ti"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Vanadium",
+      "aliases": [
+        "V"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Chromium",
+      "aliases": [
+        "Cr"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Manganese",
+      "aliases": [
+        "Mn"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Iron",
+      "aliases": [
+        "Fe"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Cobalt",
+      "aliases": [
+        "Co"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Nickel",
+      "aliases": [
+        "Ni"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Copper",
+      "aliases": [
+        "Cu"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Zinc",
+      "aliases": [
+        "Zn"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Gallium",
+      "aliases": [
+        "Ga"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Germanium",
+      "aliases": [
+        "Ge"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Arsenic",
+      "aliases": [
+        "As"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Selenium",
+      "aliases": [
+        "Se"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Bromine",
+      "aliases": [
+        "Br"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Krypton",
+      "aliases": [
+        "Kr"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Rubidium",
+      "aliases": [
+        "Rb"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Strontium",
+      "aliases": [
+        "Sr"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Yttrium",
+      "aliases": [
+        "Y"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Zirconium",
+      "aliases": [
+        "Zr"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Niobium",
+      "aliases": [
+        "Nb"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Molybdenum",
+      "aliases": [
+        "Mo"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Technetium",
+      "aliases": [
+        "Tc"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Ruthenium",
+      "aliases": [
+        "Ru"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Rhodium",
+      "aliases": [
+        "Rh"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Palladium",
+      "aliases": [
+        "Pd"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Silver",
+      "aliases": [
+        "Ag"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Cadmium",
+      "aliases": [
+        "Cd"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Indium",
+      "aliases": [
+        "In"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Tin",
+      "aliases": [
+        "Sn"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Antimony",
+      "aliases": [
+        "Sb"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Tellurium",
+      "aliases": [
+        "Te"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Iodine",
+      "aliases": [
+        "I"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Xenon",
+      "aliases": [
+        "Xe"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Caesium",
+      "aliases": [
+        "Cs",
+        "cesium"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Barium",
+      "aliases": [
+        "Ba"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Lanthanum",
+      "aliases": [
+        "La"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Cerium",
+      "aliases": [
+        "Ce"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Praseodymium",
+      "aliases": [
+        "Pr"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Neodymium",
+      "aliases": [
+        "Nd"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Promethium",
+      "aliases": [
+        "Pm"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Samarium",
+      "aliases": [
+        "Sm"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Europium",
+      "aliases": [
+        "Eu"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Gadolinium",
+      "aliases": [
+        "Gd"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Terbium",
+      "aliases": [
+        "Tb"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Dysprosium",
+      "aliases": [
+        "Dy"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Holmium",
+      "aliases": [
+        "Ho"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Erbium",
+      "aliases": [
+        "Er"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Thulium",
+      "aliases": [
+        "Tm"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Ytterbium",
+      "aliases": [
+        "Yb"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Lutetium",
+      "aliases": [
+        "Lu"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Hafnium",
+      "aliases": [
+        "Hf"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Tantalum",
+      "aliases": [
+        "Ta"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Tungsten",
+      "aliases": [
+        "W",
+        "wolfram"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Rhenium",
+      "aliases": [
+        "Re"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Osmium",
+      "aliases": [
+        "Os"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Iridium",
+      "aliases": [
+        "Ir"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Platinum",
+      "aliases": [
+        "Pt"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Gold",
+      "aliases": [
+        "Au"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Mercury",
+      "aliases": [
+        "Hg"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Thallium",
+      "aliases": [
+        "Tl"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Lead",
+      "aliases": [
+        "Pb"
+      ],
+      "tier": "Shallows"
+    },
+    {
+      "name": "Bismuth",
+      "aliases": [
+        "Bi"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Polonium",
+      "aliases": [
+        "Po"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Astatine",
+      "aliases": [
+        "At"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Radon",
+      "aliases": [
+        "Rn"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Francium",
+      "aliases": [
+        "Fr"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Radium",
+      "aliases": [
+        "Ra"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Actinium",
+      "aliases": [
+        "Ac"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Thorium",
+      "aliases": [
+        "Th"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Protactinium",
+      "aliases": [
+        "Pa"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Uranium",
+      "aliases": [
+        "U"
+      ],
+      "tier": "Reef"
+    },
+    {
+      "name": "Neptunium",
+      "aliases": [
+        "Np"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Plutonium",
+      "aliases": [
+        "Pu"
+      ],
+      "tier": "Twilight"
+    },
+    {
+      "name": "Americium",
+      "aliases": [
+        "Am"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Curium",
+      "aliases": [
+        "Cm"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Berkelium",
+      "aliases": [
+        "Bk"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Californium",
+      "aliases": [
+        "Cf"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Einsteinium",
+      "aliases": [
+        "Es"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Fermium",
+      "aliases": [
+        "Fm"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Mendelevium",
+      "aliases": [
+        "Md"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Nobelium",
+      "aliases": [
+        "No"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Lawrencium",
+      "aliases": [
+        "Lr"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Rutherfordium",
+      "aliases": [
+        "Rf"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Dubnium",
+      "aliases": [
+        "Db"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Seaborgium",
+      "aliases": [
+        "Sg"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Bohrium",
+      "aliases": [
+        "Bh"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Hassium",
+      "aliases": [
+        "Hs"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Meitnerium",
+      "aliases": [
+        "Mt"
+      ],
+      "tier": "Midnight"
+    },
+    {
+      "name": "Darmstadtium",
+      "aliases": [
+        "Ds"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Roentgenium",
+      "aliases": [
+        "Rg"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Copernicium",
+      "aliases": [
+        "Cn"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Nihonium",
+      "aliases": [
+        "Nh"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Flerovium",
+      "aliases": [
+        "Fl"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Moscovium",
+      "aliases": [
+        "Mc"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Livermorium",
+      "aliases": [
+        "Lv"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Tennessine",
+      "aliases": [
+        "Ts"
+      ],
+      "tier": "Abyssal"
+    },
+    {
+      "name": "Oganesson",
+      "aliases": [
+        "Og"
+      ],
+      "tier": "Abyssal"
+    }
+  ]
+}
