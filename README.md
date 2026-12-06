@@ -2,6 +2,8 @@
 
 An open-source, self-hostable daily obscurity quiz with an underwater theme. Seven prompts, 25 seconds each: name any valid answer, and the less obvious it is, the deeper you sink. No accounts, no analytics, no API keys, and no npm dependencies.
 
+**Play it now:** https://arjunkshah12345-hash.github.io/fathom/ (static build on GitHub Pages; Depth Charge multiplayer needs a self-hosted server).
+
 ## Run locally
 
 Use Node.js 22.12 or newer. Run `npm start` and open `http://127.0.0.1:4173`. `npm test` runs the native Node tests.
